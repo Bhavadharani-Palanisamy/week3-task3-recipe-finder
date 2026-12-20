@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Finder | Discover Delicious Food</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">🍽️ Recipe<span>Finder</span></h2>
+            <p>Discover. Cook. Enjoy.</p>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Next <span>Favourite</span> Meal</h1>
+
+            <p>
+                Explore delicious recipes from around the world.
+                Search for your favourite dishes and start cooking!
+            </p>
+
+            <!-- Search Box -->
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search your favourite food..."
+                    autocomplete="off"
+                >
+
+                <button id="searchBtn">Search 🔍</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Results Section -->
+    <main class="container">
+
+        <div class="section-heading">
+            <h2>🍕 Explore Recipes</h2>
+            <p id="statusMessage">Search for something delicious!</p>
+        </div>
+
+        <!-- Loading -->
+        <div id="loader" class="loader hidden">
+            Loading delicious recipes...
+        </div>
+
+        <!-- Recipe Cards -->
+        <div id="recipeContainer" class="recipe-container"></div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>Made with ❤️ | Recipe Finder 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
